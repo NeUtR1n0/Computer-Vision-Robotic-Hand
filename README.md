@@ -4,8 +4,6 @@ A robotic hand that mimics your hand in real time. A webcam and MediaPipe track
 21 hand landmarks, Python computes finger flexion, and an ESP32 drives six servos
 through a PCA9685.
 
-![demo](Media/7)
-
 ## How it works
 ```mermaid
 flowchart LR
